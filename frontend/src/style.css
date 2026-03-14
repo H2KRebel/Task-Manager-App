@@ -1,0 +1,383 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top left, #1a73e8 0, #0f172a 45%, #020617 100%);
+  color: #0b1220;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.auth-card {
+  margin: auto;
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  padding: 2.5rem 2.75rem;
+  border-radius: 1.25rem;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.9);
+  max-width: 420px;
+  width: 100%;
+}
+
+.auth-card h1 {
+  margin: 0 0 0.5rem;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.form-group label {
+  color: #9ca3af;
+}
+
+input,
+textarea,
+select {
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.55rem;
+  border: 1px solid #1f2937;
+  background: rgba(15, 23, 42, 0.7);
+  color: #e5e7eb;
+  font-size: 0.9rem;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 1px;
+  border-color: transparent;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.primary-btn,
+.secondary-btn,
+.danger-btn,
+.link-btn {
+  border-radius: 999px;
+  padding: 0.55rem 1.2rem;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, #3b82f6, #22c55e);
+  color: white;
+  font-weight: 600;
+}
+
+.primary-btn:hover {
+  filter: brightness(1.05);
+}
+
+.secondary-btn {
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.secondary-btn:hover {
+  background: rgba(30, 64, 175, 0.9);
+}
+
+.danger-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.danger-btn:hover {
+  filter: brightness(1.05);
+}
+
+.link-btn {
+  background: transparent;
+  color: #93c5fd;
+  padding: 0.4rem 0;
+}
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
+  color: #e5e7eb;
+}
+
+.app-header h1 {
+  margin: 0;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.user-info span {
+  font-size: 0.95rem;
+  color: #cbd5f5;
+}
+
+.layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.sidebar {
+  background: rgba(15, 23, 42, 0.92);
+  color: #e5e7eb;
+  padding: 1.25rem 1.4rem;
+  border-radius: 1.1rem;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sidebar h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.filters {
+  border-top: 1px solid rgba(55, 65, 81, 0.8);
+  padding-top: 1rem;
+  margin-top: 0.25rem;
+}
+
+.filters h3 {
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+  color: #9ca3af;
+}
+
+.content {
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  padding: 1.25rem 1.4rem;
+  border-radius: 1.1rem;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.9);
+  display: flex;
+  flex-direction: column;
+}
+
+.content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.content-header h2 {
+  margin: 0;
+}
+
+.badge {
+  background: rgba(59, 130, 246, 0.2);
+  color: #bfdbfe;
+  border-radius: 999px;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+}
+
+.empty-state {
+  margin-top: 1.5rem;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.task-card {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 0.9rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(31, 41, 55, 0.9);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.task-card.todo {
+  border-left: 3px solid #3b82f6;
+}
+
+.task-card.in-progress {
+  border-left: 3px solid #f59e0b;
+}
+
+.task-card.done {
+  border-left: 3px solid #22c55e;
+}
+
+.task-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.task-card-header h3 {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.task-tags {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.tag {
+  font-size: 0.7rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+}
+
+.priority-low {
+  background: rgba(34, 197, 94, 0.14);
+  color: #bbf7d0;
+}
+
+.priority-medium {
+  background: rgba(59, 130, 246, 0.14);
+  color: #bfdbfe;
+}
+
+.priority-high {
+  background: rgba(239, 68, 68, 0.16);
+  color: #fecaca;
+}
+
+.status-todo {
+  background: rgba(148, 163, 184, 0.16);
+  color: #e5e7eb;
+}
+
+.status-in-progress {
+  background: rgba(234, 179, 8, 0.18);
+  color: #fef9c3;
+}
+
+.status-done {
+  background: rgba(22, 163, 74, 0.18);
+  color: #bbf7d0;
+}
+
+.task-desc {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #d1d5db;
+}
+
+.task-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.task-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.task-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .app-container {
+    padding: 1rem;
+  }
+
+  .sidebar,
+  .content {
+    padding: 1rem;
+  }
+
+  .task-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
